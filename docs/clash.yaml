@@ -1,8 +1,8 @@
-# free-grab-node v1.3.0 | 生成时间 2026-11-28T13:23Z
+# free-grab-node v1.3.0 | 生成时间 2026-11-28T21:09Z
 # 测速出口: 海外 GitHub Actions (美国) —— 仅验证「节点→海外」可达
 # 大陆可达性: 未经本地探针验证(本项目无国内云探针), 导入后请先在客户端测速筛选
 # 坏节点反馈: https://github.com/wuzhuohua168/free-grab-node/issues
-# 本轮收集 317 节点, 去重后 68 节点通过精测
+# 本轮收集 315 节点, 去重后 63 节点通过精测
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -66,75 +66,51 @@ dns:
     - +.youtube.com
     - +.googlevideo.com
 proxies:
-- name: 🇭🇰 香港 | HKG 4
-  server: 143.20.71.68
-  port: 28014
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
 - name: 🇭🇰 香港 | HKG 3
-  server: 47.86.90.31
-  port: 443
-  type: vmess
-  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
-  alterId: 0
-  cipher: auto
+  server: free.fugui.lol
+  port: 54075
+  type: vless
+  uuid: 1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9
   tls: true
-  skip-cert-verify: true
-  servername: bywxdhirqkjj8xaz.v.3dns.vip
-  network: ws
-  ws-opts:
-    path: /ws-vmess
-    headers:
-      Host: bywxdhirqkjj8xaz.v.3dns.vip
-  udp: true
+  packet-encoding: xudp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: fa514b83
+  servername: swdist.apple.com
+  client-fingerprint: ios
+  network: tcp
 - name: JP - zhuhai.uk 02
   type: http
   server: fan.571589.xyz
   port: 443
-  username: bnVsbDpudWxs
   tls: true
-- name: 🇯🇵 日本 | JPN 2
-  server: jp2game.xyy123.win
-  port: 443
-  type: vless
-  uuid: 330a570e-c0ba-4a9d-8e37-d20540cc8eaa
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: KBPuCiAKJQQtlsodm5MIBFfYf-TGsrjCK5GGJzJJli4
-    short-id: 6a3c0a718181
-  servername: stg.nvbugspro.nvidia.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇯🇵 日本 | JPN 3
-  server: jp2music.xyy123.win
-  port: 443
-  type: vless
-  uuid: 330a570e-c0ba-4a9d-8e37-d20540cc8eaa
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: KBPuCiAKJQQtlsodm5MIBFfYf-TGsrjCK5GGJzJJli4
-    short-id: 6a3c0a718181
-  servername: stg.nvbugspro.nvidia.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
+  sni: fan.571589.xyz
 - name: SG - zhuhai.uk
-  type: socks5
-  server: 66.80.2.252
-  port: 62000
-  username: usereb7d
-  password: c0a34a
-- name: 🇯🇵 日本 | JPN 4
-  server: 43.130.234.128
+  type: http
+  server: 154.26.139.24
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: 🇭🇰 香港 | HKG
+  server: 8.217.1.203
   port: 8443
-  type: hysteria2
-  password: Yuike2026cat
-  auth: Yuike2026cat
-  sni: 43-130-234-128.sslip.io
+  type: vless
+  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
+    short-id: 0bf55f64
+  servername: www.apple.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: JP - zhuhai.uk
+  type: http
+  server: fan.587475.xyz
+  port: 443
+  tls: true
   skip-cert-verify: true
 - name: sg|9317|puddincat07@Telegram
   password: '8888'
@@ -143,55 +119,14 @@ proxies:
   skip-cert-verify: true
   type: socks5
   username: '8888'
-- name: SG - zhuhai.uk 02
+- name: US - zhuhai.uk 03
   type: http
-  server: 154.26.139.24
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: 🇯🇵 日本 | JPN
-  server: jp.777678.xyz
-  port: 43812
-  type: hysteria2
-  password: nDEKfD96Ue
-  auth: nDEKfD96Ue
-  sni: jp.777678.xyz
-  skip-cert-verify: true
-- name: HK - zhuhai.uk 02
-  type: http
-  server: fan.240104.xyz
-  port: 443
+  server: 138.199.35.207
+  port: 9002
   username: 'null'
   password: 'null'
   tls: true
-  sni: fan.240104.xyz
-- name: HK - zhuhai.uk
-  type: vmess
-  server: fx9sc.xiaoyan.io
-  port: 16632
-  uuid: 967fbc94-fccd-46c2-9241-be92d4906186
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 86714acc4cc5924e812db1c117db832f.mobgslb.tbcache.com
-- name: us|2abc|puddincat07@Telegram
-  password: test123
-  port: 1080
-  server: 104.168.249.36
-  type: socks5
-  username: test123
-- name: 🇺🇸 美国 | USA 4
-  server: 23.94.78.254
-  port: 443
-  type: hysteria2
-  password: 8JyKbwVKjhMSF8b1WjuIpImoXKUCfn6
-  auth: 8JyKbwVKjhMSF8b1WjuIpImoXKUCfn6
-  sni: dl2.yuanshicheng.com
   skip-cert-verify: true
-  udp: true
 - name: 🇺🇸 美国 | USA 3
   server: 162.35.101.177
   port: 443
@@ -207,41 +142,34 @@ proxies:
   grpc-opts:
     grpc-mode: gun
     grpc-service-name: 99f2107b03f8
-- name: 🇺🇸 美国 | USA 5
-  server: fctwi.xiaoyan.io
-  port: 16648
-  type: vmess
-  uuid: 967fbc94-fccd-46c2-9241-be92d4906186
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 86714acc4cc5924e812db1c117db832f.mobgslb.tbcache.com
-- name: 🇺🇸 美国 | USA
-  server: 45.86.74.193
-  port: 443
-  type: hysteria2
-  password: 216c50f9-37dc-457d-b3f5-90732791d10d
-  auth: 216c50f9-37dc-457d-b3f5-90732791d10d
-  sni: media.embrofree.org
-  up: 100
-  down: 200
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
+- name: US - zhuhai.uk
+  type: socks5
+  server: 23.230.200.176
+  port: 62000
+  username: u1f0cijj
+  password: ppyefe3k
 - name: US - zhuhai.uk 02
   type: http
   server: 138.199.35.217
   port: 9002
-  username: 'null'
-  password: 'null'
   tls: true
   skip-cert-verify: true
+- name: 🇺🇸 美国 | USA 2
+  server: 109.172.87.68
+  port: 443
+  type: vless
+  uuid: f4b08bf1-d9bd-4755-aa88-ba922282c608
+  tls: true
+  alpn:
+  - h2
+  servername: rusamicro67.richhoodfoc.com
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /api/v2/telemetry/c3a474d77a
+    host: rusamicro67.richhoodfoc.com
+    mode: auto
+  udp: true
 - name: 🇩🇪 德国 | DEU 2
   server: sunfield.moltex.click
   port: 443
@@ -259,73 +187,48 @@ proxies:
     host: sunfield.moltex.click
     mode: auto
   udp: true
-- name: BR - zhuhai.uk
-  type: http
-  server: 134.65.17.77
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: CA - zhuhai.uk
-  type: http
-  server: 4.172.245.121
-  port: 443
-  tls: true
-  sni: 4.172.245.121
-  skip-cert-verify: true
-- name: DE - zhuhai.uk
-  type: http
-  server: 158.173.154.2
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: 🇩🇪 德国 | DEU 7
-  server: cobblestone.merlano.monster
-  port: 443
-  type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  tls: true
-  alpn:
-  - h2
-  servername: cobblestone.merlano.monster
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: glush.de5.v1
-  udp: true
-- name: 🇩🇪 德国 | DEU 16
-  server: sienna.merlano.monster
-  port: 443
-  type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  tls: true
-  alpn:
-  - http/1.1
-  servername: sienna.merlano.monster
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /api/de4/stream
-    headers:
-      Host: sienna.merlano.monster
-  udp: true
-- name: 🇮🇹 意大利 | ITA 2
-  server: 202.50.253.27
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇷🇺 俄罗斯 | RUS 2
-  server: leviko-ru0640.shopingggg.ir
+- name: 🇷🇺 俄罗斯 | RUS 4
+  server: vps3.nemnogogo.com
   port: 443
   type: vless
   uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
   tls: true
   alpn:
   - h2
+  servername: vps3.nemnogogo.com
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: mobile.api.Event
+  udp: true
+- name: CA - zhuhai.uk
+  type: http
+  server: 142.44.210.129
+  port: 443
+  tls: true
+  sni: 142.44.210.129
+  skip-cert-verify: true
+- name: 🇮🇹 意大利 | ITA 8
+  server: 202.50.253.90
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 | ITA 2
+  server: 202.50.253.36
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇷🇺 俄罗斯 | RUS 2
+  server: 201.51.12.98
+  port: 443
+  type: vless
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+  tls: true
   servername: vps3.nemnogogo.com
   client-fingerprint: firefox
   network: grpc
@@ -340,26 +243,29 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- type: ss
-  name: 🇮🇹IT意大利丨yoyapai.com (3)
-  server: 202.50.253.45
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
+- name: GR - zhuhai.uk
+  type: http
+  server: 149.22.85.78
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: MX - zhuhai.uk
+  type: socks5
+  server: 94.194.165.32
+  port: 62000
+  username: QyVdo5ks
+  password: lcFa8dTH
 - name: 🇳🇱 荷兰 | NLD
-  server: 201.51.11.65
+  server: 13.141.36.10
   port: 443
   type: vless
-  uuid: Fluffy_VPN-zKZUa4Ie
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   tls: true
-  flow: xtls-rprx-vision
   reality-opts:
-    public-key: GiDgVRVYrTkv1mZJeFVWkr736Iey2kqLM6L0eUbffV8
-  servername: absolute-disaster.org
-  client-fingerprint: firefox
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: chrome
   network: tcp
   udp: true
 - name: 🇳🇱 荷兰 | NLD 4
@@ -375,17 +281,32 @@ proxies:
     mode: auto
   udp: true
 - name: 🇷🇺 俄罗斯 | RUS 3
-  server: 201.51.12.98
+  server: sandstone.gerqix.online
   port: 443
   type: vless
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
   tls: true
-  servername: vps3.nemnogogo.com
+  alpn:
+  - h2
+  servername: sandstone.gerqix.online
   client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-mode: gun
-    grpc-service-name: mobile.api.Event
+    grpc-service-name: glush.de6.v1
+  udp: true
+- name: MX - zhuhai.uk 02
+  type: socks5
+  server: 144.225.47.68
+  port: 42000
+  username: DJy1T0dt
+  password: sZnD8GTz
+- name: 🇮🇹 意大利 | ITA 6
+  server: 202.50.253.72
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇷🇺 俄罗斯 | RUS
   server: 201.24.116.192
@@ -399,22 +320,6 @@ proxies:
   grpc-opts:
     grpc-mode: gun
     grpc-service-name: mobile.api.Event
-  udp: true
-- name: 🇩🇪 德国 | DEU 3
-  server: bookend.filnex.baby
-  port: 443
-  type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  tls: true
-  alpn:
-  - http/1.1
-  servername: ferncrest.gerqix.online
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /api/de1/stream
-    headers:
-      Host: bookend.filnex.baby
   udp: true
 - type: vless
   name: ❓未知丨yoyapai.com (50)
@@ -435,60 +340,7 @@ proxies:
     path: /js/libs
     host: static.gcore.pro
     mode: auto
-- type: ss
-  name: ❓未知丨yoyapai.com (4)
-  server: 202.50.253.99
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🇩🇪 德国 | DEU 5
-  server: pigment.merlano.monster
-  port: 443
-  type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  tls: true
-  alpn:
-  - h2
-  - http/1.1
-  servername: fieldmark.merlano.monster
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /api/de2/sync
-    host: pigment.merlano.monster
-    mode: auto
-  udp: true
-- name: NL - zhuhai.uk 03
-  type: http
-  server: 84.17.47.147
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: NL - zhuhai.uk
-  type: vless
-  server: 196.196.148.76
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 8a2e72t.nl20.h1clayd.shop
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
-    short-id: 8d0d0679f42ffd98
-- name: NL - zhuhai.uk 02
-  type: http
-  server: 84.17.47.146
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: 🇩🇪 德国 | DEU 6
+- name: 🇩🇪 德国 | DEU 3
   server: prairie.moltex.click
   port: 443
   type: vless
@@ -505,6 +357,86 @@ proxies:
     host: prairie.moltex.click
     mode: auto
   udp: true
+- name: 🇪🇪 爱沙尼亚 | EST
+  server: 82.202.182.32
+  port: 5269
+  type: vless
+  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
+  tls: true
+  reality-opts:
+    public-key: meI7RA9FgxL1yjJsbJBehEKoB2Z1ra4hyYJso9qtmFA
+    short-id: 4b198dc3bfffb7af
+  servername: max.ru
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 🇸🇦 SA_46
+  server: platform128.golnamakcert.top
+  port: 80
+  type: vless
+  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
+  tls: false
+  network: ws
+  ws-opts:
+    path: /platform128
+    headers:
+      Host: platform128.halalkhor.info
+  udp: true
+- name: 🇩🇪 德国 | DEU 5
+  server: woodgrain.filnex.baby
+  port: 443
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  tls: true
+  alpn:
+  - http/1.1
+  servername: larchbank.elvano.website
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/de2/stream
+    headers:
+      Host: woodgrain.filnex.baby
+  udp: true
+- name: TH - zhuhai.uk 03
+  type: socks5
+  server: 87.84.49.140
+  port: 62000
+  username: ks878449260d
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+- name: NL - zhuhai.uk
+  type: http
+  server: 82.196.9.7
+  port: 443
+  username: testuser1
+  password: e4b72b531a2d10900519
+  tls: true
+  sni: 52c40907.acsnet.co
+  skip-cert-verify: true
+- name: TH - zhuhai.uk 04
+  type: socks5
+  server: 82.47.154.22
+  port: 42000
+  username: userMGEj
+  password: KsySvCAP
+- name: 🇩🇪 德国 | DEU 6
+  server: 196.198.111.166
+  port: 8443
+  type: vless
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  tls: true
+  flow: xtls-rprx-vision
+  servername: usr-6b09ce88-api-v3.alcors.net
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: ID - zhuhai.uk 03
+  type: http
+  server: 178.248.73.58
+  port: 443
+  tls: true
+  sni: 178.248.73.58
+  skip-cert-verify: true
 - type: vless
   name: 🇳🇱NL荷兰丨yoyapai.com (2)
   server: 196.245.52.183
@@ -524,91 +456,97 @@ proxies:
     path: /d20896a4ce30
     mode: auto
 - name: 🇮🇹 意大利 | ITA
-  server: 202.50.253.72
+  server: 202.50.253.27
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 德国 | DEU 11
-  server: ci.cloudof1.ir
-  port: 2082
-  type: vless
-  uuid: b1758b10-8da1-4791-a1b3-44a77deea1ed
-  tls: false
-  servername: ci.cloudof1.ir
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇩🇪 德国 | DEU 13
-  server: 135.126.21.107
+- name: ID - zhuhai.uk 02
+  type: http
+  server: 103.86.116.118
   port: 443
-  type: hysteria2
-  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
-  auth: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
-  sni: de2-balance.rezproffx.ru
-  skip-cert-verify: true
-- name: 🇮🇹 意大利 | ITA 5
-  server: 202.50.253.81
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 | DEU 14
-  server: 135.126.21.106
-  port: 443
-  type: hysteria2
-  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
-  auth: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
-  sni: de1-balance.rezproffx.ru
-  skip-cert-verify: true
-- name: 🇩🇪 德国 | DEU 4
-  server: 91.107.185.86
-  port: 16893
-  type: vless
-  uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
   tls: true
-  reality-opts:
-    public-key: dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I
-    short-id: 849711f2b99d1176
-  servername: play.google.com
-  client-fingerprint: chrome
-  network: tcp
+  skip-cert-verify: true
+- name: 🇷🇺 俄罗斯 | RUS 5
+  server: leviko-ru0640.shopingggg.ir
+  port: 443
+  type: vless
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+  tls: true
+  alpn:
+  - h2
+  servername: vps3.nemnogogo.com
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: mobile.api.Event
   udp: true
-- type: ss
-  name: 🇳🇱NL荷兰丨yoyapai.com
+- name: 🇮🇹 意大利 | ITA 5
   server: 202.50.253.63
   port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: ss
   cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🇮🇩 印尼 | IDN
-  server: 130.94.95.126
+- name: 🇮🇹 意大利 | ITA 9
+  server: 202.50.253.99
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: KR - zhuhai.uk
+  type: socks5
+  server: 183.106.215.208
+  port: 1080
+- name: 🇬🇧 英国 | GBR 2
+  server: uk-tube-01.stre4m.net
+  port: 13337
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  auth: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: mother-earth.fyi
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: 🇩🇪 德国 | DEU 4
+  server: cobblestone.merlano.monster
   port: 443
   type: vless
-  uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
   tls: true
-  packet-encoding: xudp
-  reality-opts:
-    public-key: UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc
-    short-id: 2da72ce6
-  servername: navi.bankrate.com
-  client-fingerprint: chrome
-  network: tcp
-- name: 🇳🇱 荷兰 | NLD 2
-  server: 185.16.110.62
-  port: 2052
+  alpn:
+  - h2
+  servername: cobblestone.merlano.monster
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: glush.de5.v1
+  udp: true
+- name: TH - zhuhai.uk 02
+  type: socks5
+  server: 168.222.8.119
+  port: 42000
+  username: JPjarpW3
+  password: ao3W5ZML
+- name: 🇫🇷 法国 | FRA
+  server: 108.158.198.2
+  port: 443
   type: vless
-  uuid: 85432578-96fd-4613-a255-e235a81cc94b
-  tls: false
+  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
+  tls: true
+  alpn:
+  - http/1.1
+  servername: dkfsoyk9ju2as.cloudfront.net
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /?ed=2052
+    path: /
     headers:
-      Host: cd90.u8o.lol
+      Host: dkfsoyk9ju2as.cloudfront.net
   udp: true
 - type: vless
   name: 🇮🇱IL以色列丨yoyapai.com
@@ -625,53 +563,38 @@ proxies:
   reality-opts:
     public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
     short-id: 8d0d0679f42ffd98
-- name: 🇹🇭 泰国 | THA
-  server: 130.94.25.12
-  port: 443
+- name: 🇳🇱 荷兰 | NLD 2
+  server: 185.16.110.62
+  port: 2052
   type: vless
-  uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
-  tls: true
-  packet-encoding: xudp
-  reality-opts:
-    public-key: UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc
-    short-id: 2da72ce6
-  servername: navi.bankrate.com
-  client-fingerprint: chrome
-  network: tcp
-- name: DE - zhuhai.uk 04
-  type: http
-  server: 158.173.154.3
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: 🇩🇪 德国 | DEU
-  server: 196.198.111.166
-  port: 8443
-  type: vless
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  tls: true
-  flow: xtls-rprx-vision
-  servername: usr-6b09ce88-api-v3.alcors.net
-  client-fingerprint: firefox
-  network: tcp
+  uuid: 85432578-96fd-4613-a255-e235a81cc94b
+  tls: false
+  network: ws
+  ws-opts:
+    path: /?ed=2052
+    headers:
+      Host: cd90.u8o.lol
   udp: true
+- name: 🇩🇪 德国 | DEU
+  server: 135.126.21.107
+  port: 443
+  type: hysteria2
+  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
+  auth: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
+  sni: de2-balance.rezproffx.ru
+  skip-cert-verify: true
+- name: TH - zhuhai.uk 05
+  type: socks5
+  server: 168.222.8.78
+  port: 42000
+  username: JPjarpW3
+  password: ao3W5ZML
 - name: TH - zhuhai.uk
   type: socks5
-  server: 109.66.136.42
+  server: 109.66.136.242
   port: 62000
   username: r3ZzP8WW
   password: zdnivBaI
-- type: ss
-  name: ❓未知丨yoyapai.com (7)
-  server: 202.50.253.36
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
 - name: 🇳🇱 荷兰 | NLD 3
   server: 196.240.125.12
   port: 8443
@@ -683,54 +606,38 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   udp: true
-- name: ID - zhuhai.uk
-  type: http
-  server: 103.86.117.202
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- type: ss
-  name: ❓未知丨yoyapai.com (2)
-  server: 47.254.128.109
-  port: 443
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  cipher: 2022-blake3-chacha20-poly1305
-  udp: true
-  tls: false
-  skip-cert-verify: false
 - name: 🇬🇧 英国 | GBR
-  server: uk-tube-01.stre4m.net
+  server: 128.254.186.163
   port: 13337
   type: hysteria2
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   auth: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   sni: mother-earth.fyi
   skip-cert-verify: true
-  alpn:
-  - h3
-- name: 🇩🇪 德国 | DEU 12
-  server: copperplate.gerqix.online
-  port: 443
-  type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  tls: true
-  alpn:
-  - h2
-  - http/1.1
-  servername: copperplate.gerqix.online
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /api/de6/sync
-    host: copperplate.gerqix.online
-    mode: auto
+- name: 🇬🇧 英国 | GBR 3
+  server: waic.pro.main.sys-metric-report.com
+  port: 28014
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
   udp: true
-- name: KR - zhuhai.uk 02
-  type: http
-  server: 152.69.230.221
-  port: 443
-  tls: true
-  skip-cert-verify: true
+- name: ID - zhuhai.uk
+  type: socks5
+  server: 203.84.138.59
+  port: 62000
+  username: 9tcjLp2W
+  password: RRWtX6XP
+- cipher: chacha20-ietf
+  name: xx|0291|puddincat07@Telegram
+  obfs: tls1.2_ticket_auth
+  obfsparam: ''
+  password: dongtaiwang.com
+  port: 33336
+  protocol: auth_chain_a
+  protocolparam: ''
+  server: ssr2.762988.xyz
+  type: ssr
+  udp: true
 - cipher: chacha20-ietf
   name: nl|3eaa|puddincat07@Telegram
   obfs: tls1.2_ticket_auth
@@ -742,18 +649,33 @@ proxies:
   server: 109.104.153.43
   type: ssr
 - name: 🇮🇹 意大利 | ITA 3
-  server: 202.50.253.90
+  server: 202.50.253.45
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: DE - zhuhai.uk 02
+- name: 🇮🇹 意大利 | ITA 7
+  server: 202.50.253.81
+  port: 19999
   type: ss
-  server: 47.254.167.157
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 荷兰 | NLD 5
+  server: 5.23.53.44
   port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  type: vless
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  tls: true
+  alpn:
+  - http/1.1
+  servername: baza221.wba-pn.ru
+  client-fingerprint: edge
+  network: ws
+  ws-opts:
+    path: /
+  udp: true
 - type: ss
   name: ❓未知丨yoyapai.com (10)
   server: 202.50.253.18
@@ -764,158 +686,126 @@ proxies:
   tls: false
   skip-cert-verify: false
 - name: 🇪🇸 西班牙 | ESP
-  server: 194.58.60.228
+  server: api.ferrin.uk
   port: 443
   type: vless
-  uuid: bbbee51e-021e-4e65-ba03-bf7de175116f
-  tls: true
-  reality-opts:
-    public-key: PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA
-    short-id: c5548af15927b698
-  servername: node43.lmdscdn.ru
-  client-fingerprint: edge
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: livestreamcontent
-  udp: true
-- name: 🇩🇪 德国 | DEU 10
-  server: woodgrain.filnex.baby
-  port: 443
-  type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  uuid: 7d1a74fd-8a38-4a29-863f-5da53a9e557e
   tls: true
   alpn:
-  - http/1.1
-  servername: larchbank.elvano.website
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /api/de2/stream
-    headers:
-      Host: woodgrain.filnex.baby
+  - h2
+  servername: 7d1a74fd.ferrin.uk
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /es
+    host: api.ferrin.uk
+    mode: stream-one
   udp: true
 proxy-groups:
 - name: AUTO-FAST
   type: url-test
   proxies: &id001
-  - 🇭🇰 香港 | HKG 4
   - 🇭🇰 香港 | HKG 3
   - JP - zhuhai.uk 02
-  - 🇯🇵 日本 | JPN 2
-  - 🇯🇵 日本 | JPN 3
   - SG - zhuhai.uk
-  - 🇯🇵 日本 | JPN 4
+  - 🇭🇰 香港 | HKG
+  - JP - zhuhai.uk
   - sg|9317|puddincat07@Telegram
-  - SG - zhuhai.uk 02
-  - 🇯🇵 日本 | JPN
-  - HK - zhuhai.uk 02
-  - HK - zhuhai.uk
-  - us|2abc|puddincat07@Telegram
-  - 🇺🇸 美国 | USA 4
+  - US - zhuhai.uk 03
   - 🇺🇸 美国 | USA 3
-  - 🇺🇸 美国 | USA 5
-  - 🇺🇸 美国 | USA
+  - US - zhuhai.uk
   - US - zhuhai.uk 02
+  - 🇺🇸 美国 | USA 2
   - 🇩🇪 德国 | DEU 2
-  - BR - zhuhai.uk
+  - 🇷🇺 俄罗斯 | RUS 4
   - CA - zhuhai.uk
-  - DE - zhuhai.uk
-  - 🇩🇪 德国 | DEU 7
-  - 🇩🇪 德国 | DEU 16
+  - 🇮🇹 意大利 | ITA 8
   - 🇮🇹 意大利 | ITA 2
   - 🇷🇺 俄罗斯 | RUS 2
   - 🇮🇹 意大利 | ITA 4
-  - 🇮🇹IT意大利丨yoyapai.com (3)
+  - GR - zhuhai.uk
+  - MX - zhuhai.uk
   - 🇳🇱 荷兰 | NLD
   - 🇳🇱 荷兰 | NLD 4
   - 🇷🇺 俄罗斯 | RUS 3
+  - MX - zhuhai.uk 02
+  - 🇮🇹 意大利 | ITA 6
   - 🇷🇺 俄罗斯 | RUS
-  - 🇩🇪 德国 | DEU 3
   - ❓未知丨yoyapai.com (50)
-  - ❓未知丨yoyapai.com (4)
+  - 🇩🇪 德国 | DEU 3
+  - 🇪🇪 爱沙尼亚 | EST
+  - 🇸🇦 SA_46
   - 🇩🇪 德国 | DEU 5
-  - NL - zhuhai.uk 03
+  - TH - zhuhai.uk 03
   - NL - zhuhai.uk
-  - NL - zhuhai.uk 02
+  - TH - zhuhai.uk 04
   - 🇩🇪 德国 | DEU 6
+  - ID - zhuhai.uk 03
   - 🇳🇱NL荷兰丨yoyapai.com (2)
   - 🇮🇹 意大利 | ITA
-  - 🇩🇪 德国 | DEU 11
-  - 🇩🇪 德国 | DEU 13
+  - ID - zhuhai.uk 02
+  - 🇷🇺 俄罗斯 | RUS 5
   - 🇮🇹 意大利 | ITA 5
-  - 🇩🇪 德国 | DEU 14
+  - 🇮🇹 意大利 | ITA 9
+  - KR - zhuhai.uk
+  - 🇬🇧 英国 | GBR 2
   - 🇩🇪 德国 | DEU 4
-  - 🇳🇱NL荷兰丨yoyapai.com
-  - 🇮🇩 印尼 | IDN
-  - 🇳🇱 荷兰 | NLD 2
+  - TH - zhuhai.uk 02
+  - 🇫🇷 法国 | FRA
   - 🇮🇱IL以色列丨yoyapai.com
-  - 🇹🇭 泰国 | THA
-  - DE - zhuhai.uk 04
+  - 🇳🇱 荷兰 | NLD 2
   - 🇩🇪 德国 | DEU
+  - TH - zhuhai.uk 05
   - TH - zhuhai.uk
-  - ❓未知丨yoyapai.com (7)
   - 🇳🇱 荷兰 | NLD 3
-  - ID - zhuhai.uk
-  - ❓未知丨yoyapai.com (2)
   - 🇬🇧 英国 | GBR
-  - 🇩🇪 德国 | DEU 12
-  - KR - zhuhai.uk 02
+  - 🇬🇧 英国 | GBR 3
+  - ID - zhuhai.uk
+  - xx|0291|puddincat07@Telegram
   - nl|3eaa|puddincat07@Telegram
   - 🇮🇹 意大利 | ITA 3
-  - DE - zhuhai.uk 02
+  - 🇮🇹 意大利 | ITA 7
+  - 🇳🇱 荷兰 | NLD 5
   - ❓未知丨yoyapai.com (10)
   - 🇪🇸 西班牙 | ESP
-  - 🇩🇪 德国 | DEU 10
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: HK-POOL
   type: url-test
   proxies:
-  - 🇭🇰 香港 | HKG 4
   - 🇭🇰 香港 | HKG 3
-  - HK - zhuhai.uk 02
-  - HK - zhuhai.uk
+  - 🇭🇰 香港 | HKG
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: JP-POOL
   type: url-test
   proxies:
   - JP - zhuhai.uk 02
-  - 🇯🇵 日本 | JPN 2
-  - 🇯🇵 日本 | JPN 3
-  - 🇯🇵 日本 | JPN 4
-  - 🇯🇵 日本 | JPN
+  - JP - zhuhai.uk
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: US-POOL
   type: url-test
   proxies:
-  - us|2abc|puddincat07@Telegram
-  - 🇺🇸 美国 | USA 4
+  - US - zhuhai.uk 03
   - 🇺🇸 美国 | USA 3
-  - 🇺🇸 美国 | USA 5
-  - 🇺🇸 美国 | USA
+  - US - zhuhai.uk
   - US - zhuhai.uk 02
+  - 🇺🇸 美国 | USA 2
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: AI-POOL
   type: url-test
   proxies:
-  - 🇭🇰 香港 | HKG 4
   - 🇭🇰 香港 | HKG 3
-  - HK - zhuhai.uk 02
-  - HK - zhuhai.uk
+  - 🇭🇰 香港 | HKG
   - JP - zhuhai.uk 02
-  - 🇯🇵 日本 | JPN 2
-  - 🇯🇵 日本 | JPN 3
-  - 🇯🇵 日本 | JPN 4
-  - 🇯🇵 日本 | JPN
-  - us|2abc|puddincat07@Telegram
-  - 🇺🇸 美国 | USA 4
+  - JP - zhuhai.uk
+  - US - zhuhai.uk 03
   - 🇺🇸 美国 | USA 3
-  - 🇺🇸 美国 | USA 5
-  - 🇺🇸 美国 | USA
+  - US - zhuhai.uk
+  - US - zhuhai.uk 02
+  - 🇺🇸 美国 | USA 2
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: FALLBACK
