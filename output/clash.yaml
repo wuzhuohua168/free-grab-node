@@ -1,8 +1,8 @@
-# free-grab-node v1.3.0 | 生成时间 2026-12-19T07:13Z
+# free-grab-node v1.3.0 | 生成时间 2026-12-19T13:28Z
 # 测速出口: 海外 GitHub Actions (美国) —— 仅验证「节点→海外」可达
 # 大陆可达性: 未经本地探针验证(本项目无国内云探针), 导入后请先在客户端测速筛选
 # 坏节点反馈: https://github.com/wuzhuohua168/free-grab-node/issues
-# 本轮收集 403 节点, 去重后 99 节点通过精测
+# 本轮收集 401 节点, 去重后 106 节点通过精测
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -66,19 +66,38 @@ dns:
     - +.youtube.com
     - +.googlevideo.com
 proxies:
+- name: JP - zhuhai.uk 02
+  type: http
+  server: jpgmo102-cdn-route.couldflare-cdn.com
+  port: 443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
+  tls: true
+  skip-cert-verify: true
 - name: SG - zhuhai.uk
-  type: socks5
-  server: 66.80.2.252
-  port: 62000
-  username: usereb7d
-  password: c0a34a
+  type: http
+  server: 43.160.239.37
+  port: 443
+  tls: true
+  sni: 43.160.239.37
+  skip-cert-verify: true
+- name: 🇭🇰 香港 | HKG
+  server: 151.247.78.78
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: JP - zhuhai.uk
   type: http
   server: fan.571589.xyz
   port: 443
+  username: 'null'
+  password: 'null'
   tls: true
-  sni: fan.571589.xyz
-  skip-cert-verify: true
 - type: ss
   name: 🇯🇵JP日本丨yoyapai.com (4)
   server: 47.91.15.175
@@ -88,47 +107,14 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: SG - zhuhai.uk 02
-  type: http
-  server: 154.26.139.24
-  port: 443
-  tls: true
-  skip-cert-verify: true
 - name: HK - zhuhai.uk
-  type: http
-  server: fan.240104.xyz
-  port: 443
-  tls: true
-  sni: fan.240104.xyz
-  skip-cert-verify: true
-- name: 🇺🇸 美国 | USA 9
-  server: 185.155.103.209
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: socks5
+  server: 8.210.165.193
+  port: 5555
+  username: '888888'
+  password: '888888'
 - name: 🇺🇸 美国 | USA 11
-  server: 69.33.238.34
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-  udp: true
-- name: US - zhuhai.uk 03
-  type: ss
-  server: 76.9.109.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 美国 | USA 8
-  server: 95.215.201.8
+  server: 68.67.199.161
   port: 1270
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -137,21 +123,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇺🇸 美国 | USA 6
-  server: 216.122.186.52
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-- name: 🇺🇸 美国 | USA 7
-  server: 45.43.206.106
+  udp: true
+- name: 🇺🇸 美国 | USA 9
+  server: 40.27.216.25
   port: 52014
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -164,9 +138,30 @@ proxies:
   client-fingerprint: random
   network: tcp
   udp: true
+- name: 🇺🇸 美国 | USA 8
+  server: 158.173.6.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US - zhuhai.uk 03
+  type: http
+  server: 138.199.35.201
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 138.199.35.201
+  skip-cert-verify: true
 - name: 🇺🇸 美国 | USA 3
-  server: 207.210.103.6
-  port: 11371
+  server: 62.169.132.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 美国 | USA 6
+  server: 173.232.182.116
+  port: 1270
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -174,9 +169,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-  udp: true
-- name: 🇺🇸 美国 | USA 4
-  server: 202.50.253.133
+- name: US - zhuhai.uk 04
+  type: ss
+  server: 40.27.216.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 美国 | USA 7
+  server: 68.67.199.34
   port: 52014
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -188,8 +188,38 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   network: tcp
+  udp: true
+- name: 🇺🇸 美国 | USA 4
+  server: 82.153.62.161
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+- name: US - zhuhai.uk 05
+  type: http
+  server: 138.199.35.212
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 138.199.35.212
+  skip-cert-verify: true
+- name: 🇺🇸 美国 | USA 5
+  server: 76.9.109.45
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇺🇸 美国 | USA
-  server: 173.232.182.168
+  server: 40.27.216.69
   port: 11371
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -199,45 +229,7 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇺🇸 美国 | USA 10
-  server: 76.9.109.6
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇺🇸 美国 | USA 13
-  server: 40.27.216.7
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-- name: US - zhuhai.uk
-  type: http
-  server: 138.199.35.195
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 138.199.35.195
-  skip-cert-verify: true
-- name: US - zhuhai.uk 02
-  type: ss
-  server: 40.27.216.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 美国 | USA 14
-  server: 45.43.206.89
+  server: 68.67.199.53
   port: 1270
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -247,9 +239,15 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
+- name: US - zhuhai.uk 02
+  type: http
+  server: 138.199.35.210
+  port: 9002
+  tls: true
+  skip-cert-verify: true
 - name: 🇺🇸 美国 | USA 12
-  server: 173.232.182.179
-  port: 1270
+  server: 173.232.182.159
+  port: 11371
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -272,18 +270,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
 - name: 🇺🇸 美国 | USA 2
-  server: 68.67.199.197
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: 🇨🇦 加拿大 | CAN 2
-  server: 178.93.212.168
+  server: 173.232.182.105
   port: 11371
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -292,67 +279,53 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-  udp: true
+- name: 🇩🇪 德国 | DEU 18
+  server: 64.204.147.143
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 德国 | DEU 2
+  server: 64.204.147.117
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇪🇸 西班牙 | ESP 4
+  server: 93.177.115.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇦 加拿大 | CAN 2
+  server: 178.93.212.231
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: VN - zhuhai.uk
+  type: socks5
+  server: 221.133.22.195
+  port: 62000
+  username: KUs4xRXd
+  password: 480w0Yy4
 - name: CA - zhuhai.uk 02
   type: ss
-  server: 178.93.212.36
+  server: 178.93.212.162
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: VN - zhuhai.uk
-  type: socks5
-  server: 103.184.113.236
-  port: 62000
-  username: qT46DZLv
-  password: jHsK2gqs
-- name: 🇩🇪 德国 | DEU 2
-  server: 151.242.31.160
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-- name: 🇨🇭 瑞士 | CHE 8
-  server: 82.153.233.17
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: 🇿🇦 南非 | ZAF
-  server: 217.217.207.17
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: 🇬🇧 英国 | GBR 4
-  server: 176.126.194.26
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: CA - zhuhai.uk
   type: vmess
-  server: 178.93.212.69
+  server: 178.93.212.159
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -360,7 +333,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
 - name: 🇧🇪 比利时 | BEL
-  server: 188.191.111.47
+  server: 82.152.192.78
   port: 52014
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -372,46 +345,15 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   network: tcp
-- name: 🇳🇬 尼日利亚 | NGA
-  server: 31.57.98.7
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-  udp: true
-- name: 🇩🇪 德国 | DEU 7
-  server: 64.204.147.224
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
   udp: true
 - name: DE - zhuhai.uk
-  type: http
-  server: 185.44.107.166
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: 🇮🇹 意大利 | ITA 2
-  server: 202.50.253.36
-  port: 19999
   type: ss
+  server: 158.173.140.9
+  port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 瑞士 | CHE 4
-  server: 82.153.233.51
+- name: 🇩🇪 德国 | DEU 16
+  server: 64.204.147.87
   port: 11371
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -420,9 +362,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇧🇪 比利时 | BEL 2
-  server: 188.191.111.37
-  port: 52014
+- name: 🇩🇪 德国 | DEU 7
+  server: 57.129.76.128
+  port: 8443
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
@@ -430,11 +372,28 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
+  servername: adfstat.yandex.ru
   client-fingerprint: random
   network: tcp
-- name: 🇸🇪 瑞典 | SWE 3
-  server: 151.247.88.53
+  udp: true
+- name: 🇮🇹 意大利 | ITA 2
+  server: 202.50.253.15
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇮🇹 意大利 | ITA 4
+  server: 202.50.253.54
+  port: 2999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇪 比利时 | BEL 2
+  server: 147.90.31.17
   port: 1270
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -444,12 +403,16 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
-- name: CA - zhuhai.uk 03
-  type: ss
-  server: 178.93.212.108
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇪🇸 西班牙 | ESP 5
+  server: 93.177.115.33
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - type: ss
   name: 🇮🇹IT意大利丨yoyapai.com (3)
   server: 202.50.253.54
@@ -459,6 +422,22 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
+- name: FR - zhuhai.uk
+  type: http
+  server: 217.181.201.254
+  port: 8090
+  tls: true
+  skip-cert-verify: true
+- name: 🇳🇱 荷兰 | NLD
+  server: 95.155.131.159
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: CH - zhuhai.uk 01
   type: vless
   server: 82.153.233.70
@@ -473,32 +452,8 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 🇳🇱 荷兰 | NLD 4
-  server: 82.23.165.6
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇳🇱 荷兰 | NLD
-  server: 94.141.162.76
-  port: 4443
-  type: vless
-  uuid: 8182a5f5-f32c-47de-ac38-010e8681d7cb
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE
-    short-id: 3f645109a2aeec5c
-  servername: api-maps.yandex.ru
-  client-fingerprint: qq
-  network: tcp
-  udp: true
 - name: 🇪🇸 西班牙 | ESP 3
-  server: 151.247.78.79
+  server: 93.177.115.97
   port: 52014
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -510,25 +465,19 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   network: tcp
-- name: CA - zhuhai.uk 04
-  type: vmess
-  server: 178.93.212.35
+- name: 🇸🇪 瑞典 | SWE 2
+  server: 151.247.88.26
   port: 1270
+  type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   tls: true
+  skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 | CAN
-  server: 178.93.212.72
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 瑞典 | SWE 2
-  server: 151.247.88.62
-  port: 1270
+  server: 178.93.212.204
+  port: 11371
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -545,6 +494,12 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
+- name: 🇩🇪 德国 | DEU 3
+  server: 82.153.62.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - type: ss
   name: 🇮🇹IT意大利丨yoyapai.com
   server: 202.50.253.72
@@ -554,6 +509,26 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
+- name: IT - zhuhai.uk 02
+  type: ss
+  server: 202.50.253.119
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: CH - zhuhai.uk 02
+  type: vless
+  server: 82.153.233.25
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 - type: ss
   name: ❓未知丨yoyapai.com (4)
   server: 202.50.253.63
@@ -563,8 +538,8 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 🇨🇭 瑞士 | CHE 3
-  server: 82.153.233.42
+- name: 🇦🇹 奥地利 | AUT
+  server: 82.110.60.42
   port: 11371
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -574,7 +549,7 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇩🇪 德国 | DEU 5
-  server: 64.204.147.222
+  server: 82.153.62.87
   port: 11371
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -593,6 +568,16 @@ proxies:
   tls: false
   skip-cert-verify: false
 - name: 🇩🇪 德国 | DEU 15
+  server: 64.204.147.215
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 德国 | DEU 17
   server: 151.242.31.150
   port: 11371
   type: vmess
@@ -602,20 +587,22 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: TH - zhuhai.uk 03
-  type: socks5
-  server: 87.81.71.89
-  port: 42000
-  username: user9353
-  password: KsIJdV2U
 - name: NL - zhuhai.uk
   type: http
-  server: 84.17.47.150
+  server: 84.17.47.149
   port: 9002
-  username: 'null'
-  password: 'null'
   tls: true
   skip-cert-verify: true
+- name: 🇧🇪 比利时 | BEL 3
+  server: 188.191.111.56
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: DE - zhuhai.uk 01
   type: vless
   server: 170.62.194.104
@@ -630,18 +617,33 @@ proxies:
   reality-opts:
     public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
     short-id: eb3f70d5c2adb308
+- name: 🇦🇹 奥地利 | AUT 2
+  server: 82.110.60.60
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: NL - zhuhai.uk 02
+  type: http
+  server: 88.210.11.158
+  port: 9443
+  tls: true
+  sni: 88.210.11.158
+  skip-cert-verify: true
 - name: 🇩🇪 德国 | DEU 6
-  server: 151.242.31.144
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 | CHE 9
-  server: 82.153.233.81
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  server: 64.204.147.132
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - type: vless
   name: 🇪🇸ES西班牙丨yoyapai.com
   server: 196.196.148.85
@@ -656,49 +658,34 @@ proxies:
   reality-opts:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
     short-id: 361d0dd59c70516f
-- name: ES - zhuhai.uk
-  type: ss
-  server: 93.177.115.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 | CHE 2
-  server: 178.83.209.43
-  port: 52014
+- name: 🇵🇱 波兰 | POL
+  server: pl1.efv.me
+  port: 443
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 2a30e0a3-ec32-4524-b928-5a0d44da3b1e
   tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-- name: 🇩🇪 德国 | DEU 8
-  server: 64.204.147.63
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 | DEU 11
-  server: 158.173.140.9
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 | ITA
-  server: 202.50.253.6
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  servername: pl1.efv.me
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /api/v2/upload/498aee2dc35eba90cf437ae8
+    host: pl1.efv.me
+    mode: stream-one
+  udp: true
+- name: ES - zhuhai.uk
+  type: http
+  server: 188.77.69.184
+  port: 443
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇭 瑞士 | CHE
-  server: 178.83.209.16
+- name: 🇩🇪 德国 | DEU 11
+  server: 82.153.62.72
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 | DEU 8
+  server: 151.242.31.106
   port: 52014
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -710,8 +697,28 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   network: tcp
-- name: 🇨🇭 瑞士 | CHE 6
-  server: 82.153.233.25
+- name: 🇮🇹 意大利 | ITA
+  server: 185.164.175.70
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+  udp: true
+- name: 🇨🇭 瑞士 | CHE
+  server: 186.190.215.25
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇦 加拿大 | CAN 3
+  server: 178.93.212.16
   port: 52014
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -724,50 +731,14 @@ proxies:
   client-fingerprint: random
   network: tcp
 - name: 🇩🇪 德国 | DEU 13
-  server: 64.204.147.51
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇭 瑞士 | CHE 5
-  server: 186.190.215.188
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
+  server: 151.242.31.36
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇩🇪 德国 | DEU 14
-  server: 170.62.194.100
-  port: 443
-  type: vless
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: eb3f70d5c2adb308
-  servername: anytype.io
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇸🇪 瑞典 | SWE
-  server: 151.247.88.60
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇩🇪 德国 | DEU 4
-  server: 82.153.62.106
+  server: 82.153.62.134
   port: 52014
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -779,6 +750,31 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   network: tcp
+- name: 🇸🇪 瑞典 | SWE
+  server: 151.247.88.70
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+- name: KR - zhuhai.uk
+  type: socks5
+  server: 121.169.46.116
+  port: 1090
+  username: T2clM0QlM0Q6
+  password: T2clM0QlM0Q6
+- name: 🇩🇪 德国 | DEU 4
+  server: 82.153.62.117
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - type: ss
   name: ❓未知丨yoyapai.com (3)
   server: 202.50.253.18
@@ -797,56 +793,8 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: TH - zhuhai.uk 02
-  type: socks5
-  server: 82.47.154.48
-  port: 42000
-  username: userMGEj
-  password: KsySvCAP
-- name: 🇫🇷 法国 | FRA
-  server: 167.17.64.238
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇳🇱 荷兰 | NLD 2
-  server: 82.23.165.35
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: DE - zhuhai.uk 03
-  type: vless
-  server: 170.62.194.102
-  port: 443
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  flow: xtls-rprx-vision
-  tls: true
-  servername: anytype.io
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: eb3f70d5c2adb308
-- name: 🇨🇭 瑞士 | CHE 7
-  server: 178.83.209.150
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇪🇸 西班牙 | ESP 2
-  server: 151.247.78.34
+- name: 🇬🇧 英国 | GBR 2
+  server: 185.122.130.25
   port: 52014
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -858,6 +806,71 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   network: tcp
+  udp: true
+- name: GB - zhuhai.uk
+  type: http
+  server: 37.221.113.178
+  port: 9443
+  tls: true
+  sni: 37.221.113.178
+  skip-cert-verify: true
+- name: 🇫🇷 法国 | FRA
+  server: 87.85.245.8
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- name: 🇩🇪 德国 | DEU 9
+  server: 82.153.62.81
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇪 比利时 | BEL 5
+  server: 82.152.192.249
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- name: 🇳🇱 荷兰 | NLD 2
+  server: 5d0319t.nl7.h1clayd.click
+  port: 443
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 🇩🇪 德国 | DEU
+  server: 64.204.147.99
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇪🇸 西班牙 | ESP 2
+  server: 93.177.115.15
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: DE - zhuhai.uk 06
   type: vless
   server: 170.62.194.101
@@ -872,38 +885,6 @@ proxies:
   reality-opts:
     public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
     short-id: eb3f70d5c2adb308
-- name: 🇩🇪 德国 | DEU
-  server: 64.204.147.123
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇲🇽 墨西哥 | MEX
-  server: 151.242.20.15
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: 🇱🇻 拉脱维亚 | LVA
-  server: 87.82.206.8
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
 - name: SE - zhuhai.uk 03
   type: vless
   server: 151.247.88.61
@@ -918,8 +899,21 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 🇳🇱 荷兰 | NLD 3
-  server: 95.155.131.115
+- name: 🇧🇪 比利时 | BEL 4
+  server: 82.152.192.20
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+- name: 🇷🇸 塞尔维亚 | SRB
+  server: 87.86.210.16
   port: 52014
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -933,10 +927,24 @@ proxies:
   network: tcp
 - name: TH - zhuhai.uk
   type: socks5
-  server: 103.13.213.185
-  port: 42000
-  username: usercd7b
-  password: 7b2958
+  server: 87.84.49.206
+  port: 62000
+  username: ks878449260d
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+- name: 🇳🇱 荷兰 | NLD 3
+  server: 104.16.62.25
+  port: 2095
+  type: vless
+  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
+  tls: false
+  servername: render.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xn--alspeedtest.net.onlinewebsite24.ir
+    v2ray-http-upgrade: true
+  udp: true
 - type: ss
   name: ❓未知丨yoyapai.com
   server: 202.50.253.81
@@ -946,12 +954,17 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: IT - zhuhai.uk 04
-  type: socks5
-  server: 69.16.157.244
-  port: 1080
-  username: ufCobhydz4Wd
-  password: JdFlrZhqHP
+- name: LT - zhuhai.uk
+  type: vless
+  server: 45.15.179.54
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  tls: true
+  servername: bdc5a0t.lt4.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
 - name: SE - zhuhai.uk 01
   type: vless
   server: 151.247.88.88
@@ -967,17 +980,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
 - name: 🇬🇧 英国 | GBR 3
-  server: 176.126.194.6
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇬🇧 英国 | GBR
-  server: 87.83.1.34
+  server: 185.122.130.16
   port: 52014
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -989,6 +992,27 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   network: tcp
+  udp: true
+- type: ss
+  name: ❓未知丨yoyapai.com (2)
+  server: 202.50.253.36
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇬🇧 英国 | GBR
+  server: 176.126.194.44
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
 - type: ss
   name: ❓未知丨yoyapai.com (8)
   server: 202.50.253.45
@@ -998,60 +1022,63 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 🇩🇪 德国 | DEU 12
-  server: 151.242.31.34
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: 🇭🇺 匈牙利 | HUN
+  server: 87.229.35.8
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
+  skip-cert-verify: true
+  servername: xmfhlpy.com
   udp: true
 - name: KR - zhuhai.uk 02
   type: socks5
   server: 121.169.46.116
   port: 1090
-  username: VDJjbE0wUWxNMFE2VDJjbE0wUWxNMFE9Og==
-- name: DE - zhuhai.uk 02
+  username: Og%3D%3D
+  password: Og%3D%3D
+- name: 🇩🇪 德国 | DEU 12
+  server: 164.5.225.144
+  port: 443
+  type: vless
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  tls: true
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+  servername: 55661dt.nl9.hopnode.icu
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: IT - zhuhai.uk
   type: ss
-  server: 82.153.62.154
-  port: 19999
+  server: 202.50.253.45
+  port: 2999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 | ITA 3
-  server: 202.50.253.124
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
+  server: 202.50.253.128
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: DE - zhuhai.uk 02
+  type: ss
+  server: 82.153.62.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇩🇪 德国 | DEU 10
-  server: 64.204.147.133
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
+  server: 151.242.31.135
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇪🇸 西班牙 | ESP
-  server: 93.177.115.60
-  port: 11371
+  server: 151.247.78.71
+  port: 1270
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1063,103 +1090,110 @@ proxy-groups:
 - name: AUTO-FAST
   type: url-test
   proxies: &id001
+  - JP - zhuhai.uk 02
   - SG - zhuhai.uk
+  - 🇭🇰 香港 | HKG
   - JP - zhuhai.uk
   - 🇯🇵JP日本丨yoyapai.com (4)
-  - SG - zhuhai.uk 02
   - HK - zhuhai.uk
-  - 🇺🇸 美国 | USA 9
   - 🇺🇸 美国 | USA 11
-  - US - zhuhai.uk 03
+  - 🇺🇸 美国 | USA 9
   - 🇺🇸 美国 | USA 8
-  - 🇺🇸 美国 | USA 6
-  - 🇺🇸 美国 | USA 7
+  - US - zhuhai.uk 03
   - 🇺🇸 美国 | USA 3
+  - 🇺🇸 美国 | USA 6
+  - US - zhuhai.uk 04
+  - 🇺🇸 美国 | USA 7
   - 🇺🇸 美国 | USA 4
+  - US - zhuhai.uk 05
+  - 🇺🇸 美国 | USA 5
   - 🇺🇸 美国 | USA
   - 🇺🇸 美国 | USA 10
-  - 🇺🇸 美国 | USA 13
-  - US - zhuhai.uk
   - US - zhuhai.uk 02
-  - 🇺🇸 美国 | USA 14
   - 🇺🇸 美国 | USA 12
   - US - zhuhai.uk 01
   - 🇺🇸 美国 | USA 2
-  - 🇨🇦 加拿大 | CAN 2
-  - CA - zhuhai.uk 02
-  - VN - zhuhai.uk
+  - 🇩🇪 德国 | DEU 18
   - 🇩🇪 德国 | DEU 2
-  - 🇨🇭 瑞士 | CHE 8
-  - 🇿🇦 南非 | ZAF
-  - 🇬🇧 英国 | GBR 4
+  - 🇪🇸 西班牙 | ESP 4
+  - 🇨🇦 加拿大 | CAN 2
+  - VN - zhuhai.uk
+  - CA - zhuhai.uk 02
   - CA - zhuhai.uk
   - 🇧🇪 比利时 | BEL
-  - 🇳🇬 尼日利亚 | NGA
-  - 🇩🇪 德国 | DEU 7
   - DE - zhuhai.uk
+  - 🇩🇪 德国 | DEU 16
+  - 🇩🇪 德国 | DEU 7
   - 🇮🇹 意大利 | ITA 2
-  - 🇨🇭 瑞士 | CHE 4
+  - 🇮🇹 意大利 | ITA 4
   - 🇧🇪 比利时 | BEL 2
-  - 🇸🇪 瑞典 | SWE 3
-  - CA - zhuhai.uk 03
+  - 🇪🇸 西班牙 | ESP 5
   - 🇮🇹IT意大利丨yoyapai.com (3)
-  - CH - zhuhai.uk 01
-  - 🇳🇱 荷兰 | NLD 4
+  - FR - zhuhai.uk
   - 🇳🇱 荷兰 | NLD
+  - CH - zhuhai.uk 01
   - 🇪🇸 西班牙 | ESP 3
-  - CA - zhuhai.uk 04
-  - 🇨🇦 加拿大 | CAN
   - 🇸🇪 瑞典 | SWE 2
+  - 🇨🇦 加拿大 | CAN
   - 🇮🇹IT意大利丨yoyapai.com (4)
+  - 🇩🇪 德国 | DEU 3
   - 🇮🇹IT意大利丨yoyapai.com
+  - IT - zhuhai.uk 02
+  - CH - zhuhai.uk 02
   - ❓未知丨yoyapai.com (4)
-  - 🇨🇭 瑞士 | CHE 3
+  - 🇦🇹 奥地利 | AUT
   - 🇩🇪 德国 | DEU 5
   - ❓未知丨yoyapai.com (18)
   - 🇩🇪 德国 | DEU 15
-  - TH - zhuhai.uk 03
+  - 🇩🇪 德国 | DEU 17
   - NL - zhuhai.uk
+  - 🇧🇪 比利时 | BEL 3
   - DE - zhuhai.uk 01
+  - 🇦🇹 奥地利 | AUT 2
+  - NL - zhuhai.uk 02
   - 🇩🇪 德国 | DEU 6
-  - 🇨🇭 瑞士 | CHE 9
   - 🇪🇸ES西班牙丨yoyapai.com
+  - 🇵🇱 波兰 | POL
   - ES - zhuhai.uk
-  - 🇨🇭 瑞士 | CHE 2
-  - 🇩🇪 德国 | DEU 8
   - 🇩🇪 德国 | DEU 11
+  - 🇩🇪 德国 | DEU 8
   - 🇮🇹 意大利 | ITA
   - 🇨🇭 瑞士 | CHE
-  - 🇨🇭 瑞士 | CHE 6
+  - 🇨🇦 加拿大 | CAN 3
   - 🇩🇪 德国 | DEU 13
-  - 🇨🇭 瑞士 | CHE 5
   - 🇩🇪 德国 | DEU 14
   - 🇸🇪 瑞典 | SWE
+  - KR - zhuhai.uk
   - 🇩🇪 德国 | DEU 4
   - ❓未知丨yoyapai.com (3)
   - 🇮🇹IT意大利丨yoyapai.com (2)
-  - TH - zhuhai.uk 02
+  - 🇬🇧 英国 | GBR 2
+  - GB - zhuhai.uk
   - 🇫🇷 法国 | FRA
+  - 🇩🇪 德国 | DEU 9
+  - 🇧🇪 比利时 | BEL 5
   - 🇳🇱 荷兰 | NLD 2
-  - DE - zhuhai.uk 03
-  - 🇨🇭 瑞士 | CHE 7
+  - 🇩🇪 德国 | DEU
   - 🇪🇸 西班牙 | ESP 2
   - DE - zhuhai.uk 06
-  - 🇩🇪 德国 | DEU
-  - 🇲🇽 墨西哥 | MEX
-  - 🇱🇻 拉脱维亚 | LVA
   - SE - zhuhai.uk 03
-  - 🇳🇱 荷兰 | NLD 3
+  - 🇧🇪 比利时 | BEL 4
+  - 🇷🇸 塞尔维亚 | SRB
   - TH - zhuhai.uk
+  - 🇳🇱 荷兰 | NLD 3
   - ❓未知丨yoyapai.com
-  - IT - zhuhai.uk 04
+  - LT - zhuhai.uk
   - SE - zhuhai.uk 01
   - 🇬🇧 英国 | GBR 3
+  - ❓未知丨yoyapai.com (2)
   - 🇬🇧 英国 | GBR
   - ❓未知丨yoyapai.com (8)
-  - 🇩🇪 德国 | DEU 12
+  - 🇭🇺 匈牙利 | HUN
   - KR - zhuhai.uk 02
-  - DE - zhuhai.uk 02
+  - 🇩🇪 德国 | DEU 12
+  - IT - zhuhai.uk
   - 🇮🇹 意大利 | ITA 3
+  - DE - zhuhai.uk 02
   - 🇩🇪 德国 | DEU 10
   - 🇪🇸 西班牙 | ESP
   url: http://www.gstatic.com/generate_204
@@ -1167,12 +1201,14 @@ proxy-groups:
 - name: HK-POOL
   type: url-test
   proxies:
+  - 🇭🇰 香港 | HKG
   - HK - zhuhai.uk
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: JP-POOL
   type: url-test
   proxies:
+  - JP - zhuhai.uk 02
   - JP - zhuhai.uk
   - 🇯🇵JP日本丨yoyapai.com (4)
   url: http://www.gstatic.com/generate_204
@@ -1180,20 +1216,20 @@ proxy-groups:
 - name: US-POOL
   type: url-test
   proxies:
-  - 🇺🇸 美国 | USA 9
   - 🇺🇸 美国 | USA 11
-  - US - zhuhai.uk 03
+  - 🇺🇸 美国 | USA 9
   - 🇺🇸 美国 | USA 8
-  - 🇺🇸 美国 | USA 6
-  - 🇺🇸 美国 | USA 7
+  - US - zhuhai.uk 03
   - 🇺🇸 美国 | USA 3
+  - 🇺🇸 美国 | USA 6
+  - US - zhuhai.uk 04
+  - 🇺🇸 美国 | USA 7
   - 🇺🇸 美国 | USA 4
+  - US - zhuhai.uk 05
+  - 🇺🇸 美国 | USA 5
   - 🇺🇸 美国 | USA
   - 🇺🇸 美国 | USA 10
-  - 🇺🇸 美国 | USA 13
-  - US - zhuhai.uk
   - US - zhuhai.uk 02
-  - 🇺🇸 美国 | USA 14
   - 🇺🇸 美国 | USA 12
   - US - zhuhai.uk 01
   - 🇺🇸 美国 | USA 2
@@ -1202,14 +1238,16 @@ proxy-groups:
 - name: AI-POOL
   type: url-test
   proxies:
+  - 🇭🇰 香港 | HKG
   - HK - zhuhai.uk
+  - JP - zhuhai.uk 02
   - JP - zhuhai.uk
   - 🇯🇵JP日本丨yoyapai.com (4)
-  - 🇺🇸 美国 | USA 9
   - 🇺🇸 美国 | USA 11
-  - US - zhuhai.uk 03
+  - 🇺🇸 美国 | USA 9
   - 🇺🇸 美国 | USA 8
-  - 🇺🇸 美国 | USA 6
+  - US - zhuhai.uk 03
+  - 🇺🇸 美国 | USA 3
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: FALLBACK
