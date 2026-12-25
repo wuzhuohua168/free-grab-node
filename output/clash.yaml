@@ -1,8 +1,8 @@
-# free-grab-node v1.3.0 | 生成时间 2026-12-25T06:43Z
+# free-grab-node v1.3.0 | 生成时间 2026-12-25T14:25Z
 # 测速出口: 海外 GitHub Actions (美国) —— 仅验证「节点→海外」可达
 # 大陆可达性: 未经本地探针验证(本项目无国内云探针), 导入后请先在客户端测速筛选
 # 坏节点反馈: https://github.com/wuzhuohua168/free-grab-node/issues
-# 本轮收集 427 节点, 去重后 96 节点通过精测
+# 本轮收集 396 节点, 去重后 96 节点通过精测
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -204,18 +204,6 @@ proxies:
   servername: xmfhlpy.com
   sni: xmfhlpy.com
   skip-cert-verify: false
-- type: vmess
-  name: 🇺🇸US美国 (4)
-  server: 158.173.4.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  cipher: auto
-  alterId: 0
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  sni: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇺🇸 美国 | USA 11
   server: us1.relaysurf.icu
   port: 8443
@@ -233,6 +221,18 @@ proxies:
     host: us1.relaysurf.icu
     mode: packet-up
   udp: true
+- type: vmess
+  name: 🇺🇸US美国 (4)
+  server: 158.173.4.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇺🇸 美国 | USA 9
   server: 137.175.82.41
   port: 20022
@@ -263,14 +263,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: US - zhuhai.uk 05
-  type: http
-  server: 138.199.35.195
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
 - name: 🇺🇸 美国 | USA 7
   server: 140.174.60.5
   port: 443
@@ -284,6 +276,14 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   udp: true
+- name: US - zhuhai.uk 05
+  type: http
+  server: 138.199.35.195
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
 - name: US - zhuhai.uk 04
   type: hysteria2
   server: 23.82.99.162
@@ -429,6 +429,13 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: DE - zhuhai.uk
+  type: http
+  server: 158.173.154.5
+  port: 9002
+  tls: true
+  sni: 158.173.154.5
+  skip-cert-verify: true
 - type: ss
   name: ❓未知丨yoyapai.com (12)
   server: 202.50.253.54
@@ -449,13 +456,6 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
-- name: DE - zhuhai.uk
-  type: http
-  server: 158.173.154.5
-  port: 9002
-  tls: true
-  sni: 158.173.154.5
-  skip-cert-verify: true
 - type: ss
   name: 🇩🇪DE德国丨yoyapai.com (6)
   server: 202.50.253.72
@@ -664,13 +664,6 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: 🇩🇪 德国 | DEU 6
-  server: 18.199.166.160
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
 - type: vless
   name: 🇪🇸ES西班牙丨yoyapai.com
   server: 196.196.148.85
@@ -699,15 +692,13 @@ proxies:
     host: pl1.efv.me
     mode: stream-one
   udp: true
-- type: ss
-  name: ❓未知丨yoyapai.com (25)
-  server: 202.50.253.99
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
+- name: 🇩🇪 德国 | DEU 6
+  server: 18.199.166.160
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-  tls: false
-  skip-cert-verify: false
 - type: vmess
   name: 🇮🇹IT意大利
   server: 202.50.253.141
@@ -719,6 +710,15 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: ss
+  name: ❓未知丨yoyapai.com (25)
+  server: 202.50.253.99
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
   skip-cert-verify: false
 - name: 🇧🇷 巴西 | BRA 2
   server: 151.244.213.51
@@ -754,6 +754,10 @@ proxies:
   servername: xmfhlpy.com
   sni: xmfhlpy.com
   skip-cert-verify: false
+- name: KR - zhuhai.uk
+  type: socks5
+  server: 183.106.215.208
+  port: 1080
 - name: 🇧🇷 巴西 | BRA
   server: 151.244.213.9
   port: 19999
@@ -775,19 +779,6 @@ proxies:
   client-fingerprint: random
   network: tcp
   udp: true
-- name: KR - zhuhai.uk
-  type: socks5
-  server: 183.106.215.208
-  port: 1080
-- type: ss
-  name: 🇮🇹IT意大利丨yoyapai.com (2)
-  server: 202.50.253.81
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
 - name: 🇩🇪 德国 | DEU 4
   server: 83ba93671d.xorvia.ir
   port: 2091
@@ -804,6 +795,21 @@ proxies:
       Host:
       - tgju.org/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
   udp: true
+- type: ss
+  name: 🇮🇹IT意大利丨yoyapai.com (2)
+  server: 202.50.253.81
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: TH - zhuhai.uk 02
+  type: socks5
+  server: 87.81.71.89
+  port: 42000
+  username: user9353
+  password: KsIJdV2U
 - name: 🇬🇧 英国 | GBR 2
   server: 82.110.60.60
   port: 11371
@@ -825,12 +831,6 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
-- name: TH - zhuhai.uk 02
-  type: socks5
-  server: 87.81.71.89
-  port: 42000
-  username: user9353
-  password: KsIJdV2U
 - name: 🇧🇷 巴西 | BRA 4
   server: 151.244.213.33
   port: 11371
@@ -842,15 +842,6 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
-- type: ss
-  name: ❓未知丨yoyapai.com (13)
-  server: 202.50.253.36
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
 - name: 🇮🇩 印尼 | IDN 2
   server: 87.229.48.16
   port: 52014
@@ -865,6 +856,15 @@ proxies:
   client-fingerprint: random
   network: tcp
   udp: true
+- type: ss
+  name: ❓未知丨yoyapai.com (13)
+  server: 202.50.253.36
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
 - name: NL - zhuhai.uk 04
   type: http
   server: 51.159.225.196
@@ -911,17 +911,15 @@ proxies:
   tls: true
   sni: 159.69.94.125
   skip-cert-verify: true
-- name: 🇲🇽 墨西哥 | MEX
-  server: 178.93.231.8
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: DE - zhuhai.uk 04
+  type: http
+  server: 167.172.172.190
+  port: 443
+  username: testuser1
+  password: e4b72b531a2d10900519
   tls: true
+  sni: a7acacbe.acsnet.co
   skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
 - name: 🇩🇪 德国 | DEU
   server: 64.204.147.89
   port: 1270
@@ -933,15 +931,6 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
-- name: DE - zhuhai.uk 04
-  type: http
-  server: 167.172.172.190
-  port: 443
-  username: testuser1
-  password: e4b72b531a2d10900519
-  tls: true
-  sni: a7acacbe.acsnet.co
-  skip-cert-verify: true
 - type: ss
   name: ❓未知丨yoyapai.com (17)
   server: 202.50.253.18
@@ -951,6 +940,17 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
+- name: 🇲🇽 墨西哥 | MEX
+  server: 178.93.231.8
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
 - name: TH - zhuhai.uk
   type: socks5
   server: 82.47.152.174
@@ -959,6 +959,17 @@ proxies:
   password: Ks4Iab43
 - name: 🇧🇷 巴西 | BRA 6
   server: 151.244.213.26
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- name: 🇳🇴 挪威 | NOR
+  server: 84.75.165.26
   port: 1270
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -979,16 +990,12 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
-- name: 🇳🇴 挪威 | NOR
-  server: 84.75.165.26
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
+- name: 🇧🇷 巴西 | BRA 3
+  server: 151.244.213.54
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇲🇽 墨西哥 | MEX 2
   server: 178.93.231.16
@@ -1003,13 +1010,6 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   network: tcp
-  udp: true
-- name: 🇧🇷 巴西 | BRA 3
-  server: 151.244.213.54
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - type: ss
   name: ❓未知丨yoyapai.com (24)
@@ -1093,13 +1093,13 @@ proxy-groups:
   - HK - zhuhai.uk
   - 🇸🇬 新加坡 | SGP 4
   - 🇺🇸US美国
-  - 🇺🇸US美国 (4)
   - 🇺🇸 美国 | USA 11
+  - 🇺🇸US美国 (4)
   - 🇺🇸 美国 | USA 9
   - US - zhuhai.uk 03
   - 🇺🇸 美国 | USA 8
-  - US - zhuhai.uk 05
   - 🇺🇸 美国 | USA 7
+  - US - zhuhai.uk 05
   - US - zhuhai.uk 04
   - 🇺🇸 美国 | USA 5
   - 🇺🇸 美国 | USA
@@ -1114,9 +1114,9 @@ proxy-groups:
   - 🇩🇪 德国 | DEU 2
   - ❓未知丨yoyapai.com (11)
   - 🇧🇪 比利时 | BEL
+  - DE - zhuhai.uk
   - ❓未知丨yoyapai.com (12)
   - 🇩🇪 德国 | DEU 7
-  - DE - zhuhai.uk
   - 🇩🇪DE德国丨yoyapai.com (6)
   - 🇧🇷 巴西 | BRA 5
   - 🇧🇪 比利时 | BEL 2
@@ -1136,39 +1136,39 @@ proxy-groups:
   - NL - zhuhai.uk
   - 🇦🇹 奥地利 | AUT 2
   - NL - zhuhai.uk 02
-  - 🇩🇪 德国 | DEU 6
   - 🇪🇸ES西班牙丨yoyapai.com
   - 🇵🇱 波兰 | POL
-  - ❓未知丨yoyapai.com (25)
+  - 🇩🇪 德国 | DEU 6
   - 🇮🇹IT意大利
+  - ❓未知丨yoyapai.com (25)
   - 🇧🇷 巴西 | BRA 2
   - 🇩🇪 德国 | DEU 11
   - 🇨🇦CA加拿大
+  - KR - zhuhai.uk
   - 🇧🇷 巴西 | BRA
   - 🇸🇪 瑞典 | SWE
-  - KR - zhuhai.uk
-  - 🇮🇹IT意大利丨yoyapai.com (2)
   - 🇩🇪 德国 | DEU 4
+  - 🇮🇹IT意大利丨yoyapai.com (2)
+  - TH - zhuhai.uk 02
   - 🇬🇧 英国 | GBR 2
   - 🇧🇷 巴西 | BRA 8
-  - TH - zhuhai.uk 02
   - 🇧🇷 巴西 | BRA 4
-  - ❓未知丨yoyapai.com (13)
   - 🇮🇩 印尼 | IDN 2
+  - ❓未知丨yoyapai.com (13)
   - NL - zhuhai.uk 04
   - 🇮🇩 印尼 | IDN
   - 🇩🇪 德国 | DEU 9
   - DE - zhuhai.uk 03
-  - 🇲🇽 墨西哥 | MEX
-  - 🇩🇪 德国 | DEU
   - DE - zhuhai.uk 04
+  - 🇩🇪 德国 | DEU
   - ❓未知丨yoyapai.com (17)
+  - 🇲🇽 墨西哥 | MEX
   - TH - zhuhai.uk
   - 🇧🇷 巴西 | BRA 6
-  - 🇲🇽 墨西哥 | MEX 3
   - 🇳🇴 挪威 | NOR
-  - 🇲🇽 墨西哥 | MEX 2
+  - 🇲🇽 墨西哥 | MEX 3
   - 🇧🇷 巴西 | BRA 3
+  - 🇲🇽 墨西哥 | MEX 2
   - ❓未知丨yoyapai.com (24)
   - 🇬🇧 英国 | GBR
   - 🇩🇪 德国 | DEU 12
@@ -1197,13 +1197,13 @@ proxy-groups:
   type: url-test
   proxies:
   - 🇺🇸US美国
-  - 🇺🇸US美国 (4)
   - 🇺🇸 美国 | USA 11
+  - 🇺🇸US美国 (4)
   - 🇺🇸 美国 | USA 9
   - US - zhuhai.uk 03
   - 🇺🇸 美国 | USA 8
-  - US - zhuhai.uk 05
   - 🇺🇸 美国 | USA 7
+  - US - zhuhai.uk 05
   - US - zhuhai.uk 04
   - 🇺🇸 美国 | USA 5
   - 🇺🇸 美国 | USA
@@ -1227,8 +1227,8 @@ proxy-groups:
   - 🇯🇵JP日本丨yoyapai.com (4)
   - 🇯🇵 日本 | JPN
   - 🇺🇸US美国
-  - 🇺🇸US美国 (4)
   - 🇺🇸 美国 | USA 11
+  - 🇺🇸US美国 (4)
   - 🇺🇸 美国 | USA 9
   - US - zhuhai.uk 03
   url: http://www.gstatic.com/generate_204
